@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Labs — O Futuro das Novelas</title>
+    <meta name="description" content="Assine novelas verticais geradas por IA. Entretenimento imersivo do futuro.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="assets/logo.png" alt="AI Labs Logo">
+                <span>AI Labs</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#showcase">Novelas</a></li>
+                <li><a href="#como-funciona">Como funciona</a></li>
+                <li><a href="#feature">IA para criadores</a></li>
+                <li><a href="#pricing">Assinar</a></li>
+            </ul>
+            <a href="#pricing" class="btn btn-primary">Assinar agora</a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#showcase">Novelas</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#feature">IA para criadores</a>
+        <a href="#pricing">Assinar</a>
+    </div>
+
+    <section class="hero" id="hero">
+        <canvas id="hero-canvas"></canvas>
+        <div class="hero-content container">
+            <div class="hero-badge reveal-up">
+                <span class="badge-dot"></span>
+                Novo formato de entretenimento
+            </div>
+            <h1 class="hero-title reveal-up">
+                Novelas do futuro,<br>
+                <span class="gradient-text">geradas por IA</span>
+            </h1>
+            <p class="hero-subtitle reveal-up">
+                Assine e consuma histórias verticais imersivas, criadas em tempo real por inteligência artificial. 
+                O entretenimento que se adapta a você.
+            </p>
+            <div class="hero-cta reveal-up">
+                <a href="#pricing" class="btn btn-glow btn-large">Assinar agora</a>
+                <a href="#showcase" class="btn btn-outline btn-large">Explorar novelas</a>
+            </div>
+            <div class="hero-metrics reveal-up">
+                <div class="metric">
+                    <strong>10k+</strong>
+                    <span>Episódios gerados</span>
+                </div>
+                <div class="metric">
+                    <strong>50k+</strong>
+                    <span>Assinantes</span>
+                </div>
+                <div class="metric">
+                    <strong>4.9</strong>
+                    <span>Nota média</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span></span>
+        </div>
+    </section>
+
+    <section class="showcase" id="showcase">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">Biblioteca</span>
+                <h2>Explore as novelas verticais</h2>
+                <p>Conteúdo imersivo no formato que você já ama</p>
+            </div>
+            <div class="carousel-3d-wrapper reveal-up">
+                <div class="carousel-3d" id="carousel3d">
+                    <div class="carousel-item active">
+                        <div class="phone-mockup">
+                            <div class="phone-screen">
+                                <div class="story-cover" style="--bg: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);">
+                                    <span class="story-tag">Drama</span>
+                                    <h3>O Segredo do Apartamento 304</h3>
+                                    <p>IA gerou 12 episódios</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="phone-mockup">
+                            <div class="phone-screen">
+                                <div class="story-cover" style="--bg: linear-gradient(135deg, #2e1a1a 0%, #3e1616 100%);">
+                                    <span class="story-tag">Suspense</span>
+                                    <h3>Última Mensagem</h3>
+                                    <p>IA gerou 8 episódios</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="phone-mockup">
+                            <div class="phone-screen">
+                                <div class="story-cover" style="--bg: linear-gradient(135deg, #1a2e1a 0%, #163e16 100%);">
+                                    <span class="story-tag">Romance</span>
+                                    <h3>Amor em 15 Segundos</h3>
+                                    <p>IA gerou 20 episódios</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="phone-mockup">
+                            <div class="phone-screen">
+                                <div class="story-cover" style="--bg: linear-gradient(135deg, #2e2e1a 0%, #3e3e16 100%);">
+                                    <span class="story-tag">Ficção</span>
+                                    <h3>Neo-Tokyo 2084</h3>
+                                    <p>IA gerou 15 episódios</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="phone-mockup">
+                            <div class="phone-screen">
+                                <div class="story-cover" style="--bg: linear-gradient(135deg, #1a1a1a 0%, #2e2e2e 100%);">
+                                    <span class="story-tag">Terror</span>
+                                    <h3>O Sussurro na Parede</h3>
+                                    <p>IA gerou 10 episódios</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn" id="prevBtn" aria-label="Anterior">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+                    </button>
+                    <button class="carousel-btn" id="nextBtn" aria-label="Próximo">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="como-funciona" id="como-funciona">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">Jornada</span>
+                <h2>Como funciona</h2>
+                <p>Três passos para começar a assistir</p>
+            </div>
+            <div class="steps">
+                <div class="step reveal-up">
+                    <div class="step-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                    </div>
+                    <div class="step-number">01</div>
+                    <h3>Assine</h3>
+                    <p>Escolha o plano e tenha acesso ilimitado à biblioteca de novelas verticais geradas por IA.</p>
+                </div>
+                <div class="step reveal-up">
+                    <div class="step-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                    </div>
+                    <div class="step-number">02</div>
+                    <h3>Escolha sua novela</h3>
+                    <p>Navegue por gêneros e descubra histórias personalizadas que se adaptam ao seu gosto.</p>
+                </div>
+                <div class="step reveal-up">
+                    <div class="step-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                    </div>
+                    <div class="step-number">03</div>
+                    <h3>Consuma episódios</h3>
+                    <p>Assista episódios curtos no formato vertical, perfeito para qualquer momento do seu dia.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="feature" id="feature">
+        <div class="container">
+            <div class="feature-grid">
+                <div class="feature-content reveal-up">
+                    <span class="section-tag">Diferencial</span>
+                    <h2>IA que analisa trends do TikTok e sugere roteiros virais</h2>
+                    <p>Nossa inteligência artificial escaneia milhões de dados em tempo real para identificar o que está bombando e transformar em narrativas envolventes.</p>
+                    <ul class="feature-list">
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Análise de engajamento em tempo real
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Roteiros otimizados para retenção
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Adaptação automática de tom e estilo
+                        </li>
+                    </ul>
+                </div>
+                <div class="feature-visual reveal-up">
+                    <div class="glass-card mock-ui">
+                        <div class="mock-header">
+                            <div class="mock-dot"></div>
+                            <div class="mock-dot"></div>
+                            <div class="mock-dot"></div>
+                        </div>
+                        <div class="mock-body">
+                            <div class="mock-chart">
+                                <div class="chart-bar" style="height: 40%"></div>
+                                <div class="chart-bar" style="height: 70%"></div>
+                                <div class="chart-bar active" style="height: 100%"></div>
+                                <div class="chart-bar" style="height: 60%"></div>
+                                <div class="chart-bar" style="height: 80%"></div>
+                            </div>
+                            <div class="mock-insight">
+                                <span class="insight-label">Trend detectada</span>
+                                <strong>Plot twist no min 0:45</strong>
+                                <span class="insight-stat">+340% retenção</span>
+                            </div>
+                            <div class="mock-script">
+                                <div class="script-line"></div>
+                                <div class="script-line short"></div>
+                                <div class="script-line"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="upload" id="upload">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">Para criadores</span>
+                <h2>Publique na plataforma</h2>
+                <p>Criadores podem enviar suas próprias novelas verticais para a plataforma</p>
+            </div>
+            <div class="upload-area reveal-up">
+                <div class="upload-zone" id="uploadZone">
+                    <div class="upload-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                    </div>
+                    <h3>Arraste e solte seus vídeos</h3>
+                    <p>ou <span class="upload-link">clique para selecionar</span></p>
+                    <div class="upload-formats">MP4, MOV, WEBM até 500MB</div>
+                    <input type="file" id="fileInput" accept="video/*" multiple hidden>
+                </div>
+                <div class="upload-preview" id="uploadPreview"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="social-proof" id="social-proof">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">Comunidade</span>
+                <h2>O que estão dizendo</h2>
+            </div>
+            <div class="metrics-grid reveal-up">
+                <div class="metric-card">
+                    <strong class="gradient-text">10k+</strong>
+                    <span>Episódios gerados por IA</span>
+                </div>
+                <div class="metric-card">
+                    <strong class="gradient-text">50k+</strong>
+                    <span>Assinantes ativos</span>
+                </div>
+                <div class="metric-card">
+                    <strong class="gradient-text">2M+</strong>
+                    <span>Minutos assistidos</span>
+                </div>
+                <div class="metric-card">
+                    <strong class="gradient-text">4.9</strong>
+                    <span>Nota média dos usuários</span>
+                </div>
+            </div>
+            <div class="testimonials">
+                <div class="testimonial reveal-up">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"É viciante. Acabo assistindo 20 episódios sem perceber. A qualidade das histórias melhora a cada semana."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">LM</div>
+                        <div>
+                            <strong>Luiza Mendes</strong>
+                            <span>Assinante há 3 meses</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial reveal-up">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"Como criador, a ferramenta de análise de trends me economiza horas de pesquisa. Meu engajamento dobrou."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RF</div>
+                        <div>
+                            <strong>Rafael Fernandes</strong>
+                            <span>Criador de conteúdo</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial reveal-up">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"Finalmente um formato de novela que cabe na minha rotina. 2 minutos e já estou dentro da história."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AC</div>
+                        <div>
+                            <strong>Ana Costa</strong>
+                            <span>Assinante há 1 mês</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">Assinatura</span>
+                <h2>Escolha seu plano</h2>
+                <p>Acesse todo o conteúdo por um preço acessível</p>
+            </div>
+            <div class="pricing-cards">
+                <div class="pricing-card reveal-up">
+                    <div class="pricing-header">
+                        <h3>Mensal</h3>
+                        <div class="pricing-price">
+                            <span class="currency">R$</span>
+                            <span class="amount">29</span>
+                            <span class="period">/mês</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Acesso ilimitado à biblioteca</li>
+                        <li>5 novelas simultâneas</li>
+                        <li>Qualidade HD</li>
+                        <li>Suporte por email</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-block">Assinar Mensal</a>
+                </div>
+                <div class="pricing-card featured reveal-up">
+                    <div class="pricing-badge">Mais popular</div>
+                    <div class="pricing-header">
+                        <h3>Anual</h3>
+                        <div class="pricing-price">
+                            <span class="currency">R$</span>
+                            <span class="amount">19</span>
+                            <span class="period">/mês</span>
+                        </div>
+                        <p class="pricing-note">Cobrado anualmente (R$ 228/ano)</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Acesso ilimitado à biblioteca</li>
+                        <li>Novelas ilimitadas</li>
+                        <li>Qualidade 4K</li>
+                        <li>Suporte prioritário</li>
+                        <li>Acesso antecipado a lançamentos</li>
+                    </ul>
+                    <a href="#" class="btn btn-glow btn-block">Assinar Anual</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="final-cta" id="final-cta">
+        <div class="container">
+            <div class="final-cta-content reveal-up">
+                <h2>O futuro das novelas começa agora</h2>
+                <p>Junte-se a milhares de pessoas que já descobriram o entretenimento do futuro. Assine hoje e ganhe 7 dias grátis.</p>
+                <a href="#pricing" class="btn btn-glow btn-large">Quero começar grátis</a>
+                <span class="final-cta-note">Cancele a qualquer momento. Sem compromisso.</span>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <img src="assets/logo.png" alt="AI Labs Logo">
+                        <span>AI Labs</span>
+                    </a>
+                    <p>O futuro do entretenimento vertical, gerado por inteligência artificial.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Produto</h4>
+                    <a href="#showcase">Novelas</a>
+                    <a href="#feature">IA para criadores</a>
+                    <a href="#pricing">Preços</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Empresa</h4>
+                    <a href="#">Sobre</a>
+                    <a href="#">Carreiras</a>
+                    <a href="#">Contato</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <a href="#">Termos</a>
+                    <a href="#">Privacidade</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AI Labs. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
